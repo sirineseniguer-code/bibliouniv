@@ -59,7 +59,9 @@ async function charger() {
       image.alt = livre.titre;
       image.width = 120;
     }
-    ajouter(carte, "h3", livre.titre);
+    const titre = ajouter(carte, "h3", "");
+    const lien = ajouter(titre, "a", livre.titre);
+    lien.href = "livre.php?id=" + livre.id;
     ajouter(carte, "p", livre.auteur);
     ajouter(carte, "p", livre.categorie);
     ajouter(carte, "strong", livre.nb_disponibles > 0 ? "Disponible" : "Indisponible");
