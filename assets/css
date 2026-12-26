@@ -1,0 +1,28 @@
+body {
+     font-family: Arial, sans-serif;
+      margin: 0; background: #f4f6f8;
+     }
+nav {
+     background: #1f3a5f;
+      padding: 15px;
+     }
+nav a {
+     color: white;
+      margin-right: 20px;
+       text-decoration: none;
+     }
+main, footer { 
+    max-width: 1000px;
+     margin: auto;
+      padding: 20px;
+     }
+.cartes { 
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+     }
+.cartes article {
+     background: white;
+      padding: 15px;
+       border-radius: 8px;
+     }
