@@ -10,4 +10,5 @@ require "../includes/header.php";
 <p><a href="categories.php">Gérer les catégories</a></p>
 <p><a href="livres.php">Gérer les livres</a></p>
 <p><a href="livre_form.php">Ajouter un livre</a></p>
+<p><a href="reservations.php">Réservations</a></p>
 <?php require "../includes/footer.php"; ?>
