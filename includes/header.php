@@ -12,6 +12,12 @@
     <a href="/bibliouniv/index.php">Accueil</a>
     <a href="/bibliouniv/catalogue.php">Catalogue</a>
     <a href="/bibliouniv/contact.php">Contact</a>
+    <?php if (isset($_SESSION["id"])): ?>
+    <a href="/bibliouniv/auth/logout.php">Déconnexion</a>
+    <?php else: ?>
+  <a href="/bibliouniv/auth/login.php">Connexion</a>
+  <a href="/bibliouniv/auth/register.php">Inscription</a>
+     <?php endif; ?>
   </nav>
 </header>
 <main></main>
