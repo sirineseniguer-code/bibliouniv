@@ -26,3 +26,25 @@ main, footer {
       padding: 15px;
        border-radius: 8px;
      }
+     nav { 
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+           }
+     img, canvas { 
+          max-width: 100%; 
+     }
+      input, select, textarea, button {
+          padding: 8px;
+          margin: 3px 0;
+          max-width: 100%; }
+
+@media (max-width: 600px) {
+  nav {
+      flex-direction: column;
+      }
+  input, select, textarea {
+      width: 100%; 
+      box-sizing: border-box; 
+     }
+}
