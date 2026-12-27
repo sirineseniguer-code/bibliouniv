@@ -9,4 +9,5 @@ if (($_SESSION["role"] ?? "") !== "admin") {
 require "../includes/header.php";
 ?>
 <h1>Espace administrateur</h1>
+<p><a href="categories.php">Gérer les catégories</a></p>
 <?php require "../includes/footer.php"; ?>
