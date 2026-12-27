@@ -37,6 +37,7 @@ foreach ($req->fetchAll() as $e) {
 require "../includes/header.php";
 ?>
 <h1>Espace étudiant</h1>
+<p><a href="profil.php">Mon profil</a></p>
 <p>Emprunts en cours : <?= count($encours) ?> |
    Réservations en attente : <?= count($reservations) ?> |
    Retards : <?= $retards ?></p>
