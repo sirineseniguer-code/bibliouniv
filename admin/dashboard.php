@@ -11,4 +11,7 @@ require "../includes/header.php";
 <p><a href="livres.php">Gérer les livres</a></p>
 <p><a href="livre_form.php">Ajouter un livre</a></p>
 <p><a href="reservations.php">Réservations</a></p>
+<p><a href="emprunts.php">Emprunts et retours</a></p>
+
+
 <?php require "../includes/footer.php"; ?>
